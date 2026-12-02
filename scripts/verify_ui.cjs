@@ -46,6 +46,7 @@ const browserOptions = {headless:true, executablePath:CHROME, args:['--no-sandbo
           await page.locator('.site-header .site-menu summary').click();
           const visible = await page.locator('.site-header .site-menu nav').isVisible();
           if (!visible) errors.push('Mobile navigation does not open');
+          await page.locator('.site-header .site-menu summary').click();
         }
         if (route === '/publications/') {
           const all = await page.locator('article[data-article-topic]').count();
@@ -55,9 +56,22 @@ const browserOptions = {headless:true, executablePath:CHROME, args:['--no-sandbo
             errors.push('Publication category filters broken');
         }
         if (route === '/') {
+          const questions = await page.locator('a.eq-question-link').count();
+          if (questions !== 4) errors.push('Expected four question-led entries, got '+questions);
           await page.locator('button[data-filter="ai"]').click();
           const visible = await page.locator('a.article:visible').count();
           if (visible < 1 || visible >= 5) errors.push('Homepage feature filters broken');
+          await page.locator('button[data-filter="all"]').click();
+          await page.locator('.site-search-trigger').click();
+          if (!await page.locator('dialog.eq-search-dialog').isVisible()) errors.push('Search dialog did not open');
+          await page.locator('dialog.eq-search-dialog input[type="search"]').fill('BitLocker');
+          try {
+            await page.locator('dialog.eq-search-dialog a[href*="bitlocker"]').first().waitFor({timeout:8000});
+          } catch {
+            errors.push('Publication catalogue search did not return BitLocker article');
+          }
+          await page.keyboard.press('Escape');
+          if (await page.locator('dialog.eq-search-dialog').isVisible()) errors.push('Escape did not close search');
         }
         const file = path.join(OUTPUT, `${route === '/' ? 'home' : route.replace(/\W+/g,'-').replace(/^-|-$/g,'')}-${viewport.name}.png`);
         if ((route === '/' || route === '/publications/' || route === '/research/') && !errors.length) {

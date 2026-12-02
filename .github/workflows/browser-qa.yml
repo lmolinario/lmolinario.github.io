@@ -12,6 +12,8 @@ on:
       - 'assets/app-editorial.css'
       - 'publications/index.html'
       - 'index.html'
+      - 'assets/site.js'
+      - 'assets/social-card.svg'
 
 permissions:
   contents: read
