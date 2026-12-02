@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Lello Molinario — Digital Forensics, Cybersecurity and Trustworthy AI">
-<defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#152622"/><stop offset="1" stop-color="#203832"/></linearGradient><radialGradient id="glow" cx="88%" cy="26%" r="72%"><stop offset="0" stop-color="#8bb75a" stop-opacity=".18"/><stop offset="1" stop-color="#142923" stop-opacity="0"/></radialGradient><pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#d5f8aa" stroke-opacity=".13" stroke-width="1"/></pattern></defs>
-<rect width="1200" height="630" fill="url(#background)"/><rect width="1200" height="630" fill="url(#glow)"/><rect x="640" y="0" width="560" height="630" fill="url(#grid)" opacity=".65"/>
-<rect x="77" y="55" rx="24" ry="24" width="48" height="48" fill="#d7fa74"/><text x="86" y="85" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="17" fill="#16251d">LM</text>
-<text x="146" y="85" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" letter-spacing="1.7" font-size="24" fill="#f3f7f0">LELLO MOLINARIO</text>
-<path d="M78 132H1122" stroke="#718c77" stroke-width="1" stroke-opacity=".55"/>
-<text x="78" y="192" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" letter-spacing="3" fill="#d7fa74">DIGITAL FORENSICS · CYBERSECURITY · AI SECURITY</text>
-<text x="74" y="295" font-family="DejaVu Sans,Arial,sans-serif" font-size="66" font-weight="bold" letter-spacing="-2" fill="#f8faf4">Evidence needs</text>
-<text x="74" y="375" font-family="DejaVu Sans,Arial,sans-serif" font-size="70" font-weight="bold" letter-spacing="-2" fill="#d7fa74">better decisions.</text>
-<text x="78" y="443" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" fill="#c7d9c9">Research · Digital evidence · Trustworthy AI</text>
-<path d="M78 499H810" stroke="#7c957f" stroke-width="1.5" stroke-opacity=".6"/>
-<text x="78" y="545" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" fill="#d5e4d6">lmolinario.github.io</text>
-<g transform="translate(1064 362)" fill="none" stroke="#bee99a" stroke-opacity=".75"><circle r="123" stroke-width="1.5"/><circle r="90" stroke-width="1.5"/><circle r="60" stroke-width="1.5"/><path d="M-150 0H150 M0 -150V150 M-105 -105L105 105 M105 -105L-105 105" stroke-width="1.2"/></g>
-<circle cx="1064" cy="362" r="13" fill="#d7fa74"/><circle cx="1064" cy="362" r="24" fill="none" stroke="#d7fa74" stroke-width="1.8" opacity=".65"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="What if the evidence doesn't tell the whole story? — Lello Molinario">
+<defs><pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" stroke="#cbc6bc" stroke-opacity=".38" stroke-width="1" fill="none"/></pattern></defs>
+<rect width="1200" height="630" fill="#f6f4ef"/>
+<rect width="1200" height="630" fill="url(#grid)" opacity=".34"/>
+<path d="M77 72H1123" stroke="#4a4b45" stroke-width="1.5"/>
+<text x="78" y="54" fill="#282b27" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="bold" letter-spacing="0">LELLO MOLINARIO /</text>
+<text x="1123" y="54" text-anchor="end" fill="#a13d32" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="2">EVIDENCE, QUESTIONED</text>
+<text x="78" y="157" fill="#9d4337" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="2.4">DIGITAL FORENSICS  /  CYBERSECURITY  /  AI ROBUSTNESS</text>
+<text x="73" y="270" fill="#252824" font-family="DejaVu Sans,Arial,sans-serif" font-size="64" font-weight="bold" letter-spacing="-2">What if the evidence</text>
+<text x="73" y="355" fill="#a13d32" font-family="DejaVu Sans,Arial,sans-serif" font-size="71" font-weight="bold" letter-spacing="-3">doesn't tell</text>
+<text x="73" y="440" fill="#252824" font-family="DejaVu Sans,Arial,sans-serif" font-size="70" font-weight="bold" letter-spacing="-3">the whole story?</text>
+<g fill="none" stroke="#a27e6d" stroke-width="1.6" transform="translate(1040 355)" opacity=".75"><circle r="160"/><circle r="117"/><circle r="75"/><circle r="28"/><path d="M-170 0H170 M0 -170V170"/></g>
+<circle cx="1040" cy="355" r="13" fill="#a13d32"/>
+<path d="M78 498H1123" stroke="#aaa398" stroke-width="1.5"/>
+<text x="78" y="544" fill="#4d504a" font-family="DejaVu Sans,Arial,sans-serif" font-size="23">Question the output. Verify the method.</text>
+<text x="1123" y="583" text-anchor="end" fill="#7e443b" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="bold">lmolinario.github.io</text>
 </svg>
