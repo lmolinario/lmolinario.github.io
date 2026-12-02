@@ -133,6 +133,12 @@
   document.querySelectorAll('[data-open-search]').forEach(button => button.addEventListener('click',openSearch));
   closeButton.addEventListener('click',closeSearch);
   dialog.addEventListener('click', event => { if (event.target === dialog) closeSearch(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeSearch();
+    }
+  }, true);
   dialog.addEventListener('close', () => { if (previousFocus && previousFocus.isConnected) previousFocus.focus(); });
   input.addEventListener('input',search);
   input.addEventListener('keydown', event => {
