@@ -4,6 +4,22 @@
   "source_author_url": "https://www.redhotcyber.com/post/author/lello-molinario/",
   "articles": [
     {
+      "id": "redhotcyber-una-foto-puo-essere-autentica-ma-raccontare-una-storia-falsa-la-guida-forense-e-il-limite-dellhash",
+      "title": "Una foto può essere autentica, ma raccontare una storia falsa. La guida forense e il limite dell’hash",
+      "url": "https://www.redhotcyber.com/post/una-foto-puo-essere-autentica-ma-raccontare-una-storia-falsa-la-guida-forense-e-il-limite-dellhash/",
+      "date": "2026-12-09",
+      "description": "Scopri i metodi forensi per verificare l’autenticità di una fotografia: hash, metadati e catene di provenienza. Leggi ora per proteggere le tue prove.",
+      "topic": "forensics",
+      "tags": [
+        "Digital Forensics",
+        "Digital Evidence"
+      ],
+      "about": [
+        "Digital Forensics",
+        "Digital Evidence"
+      ]
+    },
+    {
       "id": "redhotcyber-computer-a-600-km-di-distanza-quando-unacquisizione-forense-remota-puo-nascondere-qualcosa",
       "title": "Computer a 600 km di distanza: quando un’acquisizione forense remota può nascondere qualcosa",
       "url": "https://www.redhotcyber.com/post/computer-a-600-km-di-distanza-quando-unacquisizione-forense-remota-puo-nascondere-qualcosa/",
