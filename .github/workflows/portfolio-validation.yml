@@ -1,0 +1,20 @@
+name: Portfolio validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/site.js
+      - run: node scripts/render-portfolio.mjs --check
+      - run: node scripts/check-portfolio.mjs
+      - name: Validate XML
+        run: python -c "import xml.etree.ElementTree as E; E.parse('sitemap.xml'); E.parse('feed.xml')"
