@@ -14,13 +14,7 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://lmolinario.github.io"
-PUBLIC_PAGES = [
-    "/", "/about/", "/research/", "/publications/", "/projects/",
-    "/projects/evidence-first/", "/media/", "/opengovsec/",
-    "/tools/", "/tools/osint-threat-radar/", "/tools/domain-risk-scan/",
-    "/tools/supplier-risk-screening/", "/privacy/", "/cookies/",
-    "/legal/", "/contact/",
-]
+PUBLIC_PAGES = [entry["url"] for entry in json.loads((ROOT / "data/site-pages.json").read_text(encoding="utf-8"))["pages"]]
 
 
 class Page(HTMLParser):
