@@ -321,3 +321,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 /* Contrast correction for the editorial question index and decorative numerals. */
 .eq-answer-aside span:last-child{color:#4f514c}
 .eq-answer-mark{color:#736860}
+
+/* Responsive research metrics and shared policy pages. */
+.portfolio-proof{background:var(--paper2);border-block:1px solid var(--line);padding:24px 0}.portfolio-proof-grid,.portfolio-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}.portfolio-proof-grid>a,.portfolio-metrics>div{display:flex;flex-direction:column;gap:4px;padding:14px 18px;border:1px solid var(--line);border-radius:8px;text-decoration:none}.portfolio-proof-grid strong,.portfolio-metrics strong{font-size:clamp(1.35rem,3vw,2rem);line-height:1.15;letter-spacing:-.03em}.portfolio-proof-grid span,.portfolio-metrics span{font-size:.875rem;color:var(--soft)}.portfolio-metrics{margin:18px 0}.policy-main{max-width:900px}.policy-main .card{margin:16px 0}.reading-guide li{margin:.5rem 0}.article-filters{flex-wrap:wrap}.article-filter:focus-visible{outline:3px solid #74a93b;outline-offset:3px}[hidden]{display:none!important}

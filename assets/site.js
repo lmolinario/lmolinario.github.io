@@ -114,7 +114,7 @@
       }
       if (dialog.open) search();
     } catch (error) {
-      /* The local navigation index remains fully usable offline. */
+      loaded = false; /* Retry on next search. */
     }
   }
   function openSearch() {
@@ -192,3 +192,6 @@
     status.textContent = 'Showing ' + count + ' selected article' + (count === 1 ? '' : 's');
   }));
 })();
+
+/* Publication categories. */
+(() => {const filters=[...document.querySelectorAll('[data-topic-filter]')];const cards=[...document.querySelectorAll('[data-article-topic]')];const status=document.getElementById('publication-filter-count');if(!filters.length)return;for(const button of filters){button.addEventListener('click',()=>{let count=0;for(const b of filters)b.setAttribute('aria-pressed',String(b===button));for(const card of cards){card.hidden=button.dataset.topicFilter!=='all'&&card.dataset.articleTopic!==button.dataset.topicFilter;if(!card.hidden)count++;}if(status)status.textContent='Showing '+count+' article'+(count===1?'':'s');});}})();

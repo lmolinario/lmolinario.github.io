@@ -1,0 +1,68 @@
+{
+  "pages": [
+    {
+      "url": "/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "url": "/about/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/research/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "url": "/publications/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "url": "/projects/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/projects/evidence-first/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/media/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "url": "/opengovsec/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/tools/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/tools/osint-threat-radar/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/tools/domain-risk-scan/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/tools/supplier-risk-screening/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/privacy/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/cookies/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/legal/",
+      "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/contact/",
+      "lastmod": "2026-11-19"
+    }
+  ]
+}

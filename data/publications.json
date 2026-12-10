@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "source": "Red Hot Cyber",
   "source_author_url": "https://www.redhotcyber.com/post/author/lello-molinario/",
   "articles": [
@@ -8,64 +8,92 @@
       "title": "Una foto può essere autentica, ma raccontare una storia falsa. La guida forense e il limite dell’hash",
       "url": "https://www.redhotcyber.com/post/una-foto-puo-essere-autentica-ma-raccontare-una-storia-falsa-la-guida-forense-e-il-limite-dellhash/",
       "date": "2026-12-09",
-      "description": "Scopri i metodi forensi per verificare l’autenticità di una fotografia: hash, metadati e catene di provenienza. Leggi ora per proteggere le tue prove.",
+      "description": "An unchanged hash can confirm that a collected image has not changed since acquisition, but cannot prove it was authentic beforehand. The article examines EXIF metadata, prior edits, recompression, AI-generated content and image provenance.",
       "topic": "forensics",
       "tags": [
         "Digital Forensics",
-        "Digital Evidence"
+        "Image Forensics",
+        "Hash Integrity",
+        "Image Provenance"
       ],
       "about": [
         "Digital Forensics",
-        "Digital Evidence"
-      ]
+        "Image Forensics",
+        "Hash Integrity",
+        "Image Provenance"
+      ],
+      "language": "it",
+      "category": "authenticity",
+      "featured": true
     },
     {
       "id": "redhotcyber-computer-a-600-km-di-distanza-quando-unacquisizione-forense-remota-puo-nascondere-qualcosa",
       "title": "Computer a 600 km di distanza: quando un’acquisizione forense remota può nascondere qualcosa",
       "url": "https://www.redhotcyber.com/post/computer-a-600-km-di-distanza-quando-unacquisizione-forense-remota-puo-nascondere-qualcosa/",
       "date": "2026-12-07",
-      "description": "Scopri come eseguire un’acquisizione remota affidabile, mantenendo il controllo completo delle prove digitali e gestire le interruzioni. Leggi ora.",
+      "description": "Remote forensic acquisition raises questions beyond transfer success and matching hashes. The article examines endpoint identity, collection scope, transfer security, interrupted sessions and the documentation needed to assess completeness.",
       "topic": "forensics",
       "tags": [
         "Digital Forensics",
-        "Digital Evidence"
+        "Remote Acquisition",
+        "Evidence Completeness",
+        "Data Transfer Integrity"
       ],
       "about": [
         "Digital Forensics",
-        "Digital Evidence"
-      ]
+        "Remote Acquisition",
+        "Evidence Completeness",
+        "Data Transfer Integrity"
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": true
     },
     {
       "id": "redhotcyber-hai-sequestrato-il-computer-ma-i-file-potrebbero-essere-ancora-da-unaltra-parte",
       "title": "Hai sequestrato il computer, ma i file potrebbero essere ancora da un’altra parte",
       "url": "https://www.redhotcyber.com/post/hai-sequestrato-il-computer-ma-i-file-potrebbero-essere-ancora-da-unaltra-parte/",
       "date": "2026-12-01",
-      "description": "Scopri le sfide dell’acquisizione forense nel cloud: perché i dati visibili non sono sempre quelli conservati e come distinguere locale da remoto. Leggi subito.",
+      "description": "A complete forensic image of a seized computer may still omit cloud-hosted files. The article distinguishes local data from synchronized or remote content, and explains how acquisition scope and cloud artifacts affect evidence interpretation.",
       "topic": "forensics",
       "tags": [
         "Digital Forensics",
-        "Digital Evidence"
+        "Cloud Evidence",
+        "Synchronized Files",
+        "Acquisition Scope"
       ],
       "about": [
         "Digital Forensics",
-        "Digital Evidence"
-      ]
+        "Cloud Evidence",
+        "Synchronized Files",
+        "Acquisition Scope"
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": true
     },
     {
       "id": "redhotcyber-computer-acceso-durante-unindagine-forense-staccare-il-cavo-di-rete-puo-essere-un-errore-fatale",
       "title": "Computer acceso durante un’indagine forense: staccare il cavo di rete può essere un errore fatale",
       "url": "https://www.redhotcyber.com/post/computer-acceso-durante-unindagine-forense-staccare-il-cavo-di-rete-puo-essere-un-errore-fatale/",
       "date": "2026-11-20",
-      "description": "Sai quando è più sicuro isolare la rete di un computer durante un incidente? Scopri i criteri, i rischi e le migliori pratiche per preservare le prove. Leggi ora.",
+      "description": "Disconnecting a live computer from the network can limit remote interference, but may also remove access to authenticated sessions, VPNs, shared folders and cloud data. The article examines the competing risks behind network isolation decisions.",
       "topic": "forensics",
       "tags": [
         "Digital Forensics",
-        "Digital Evidence"
+        "Network Isolation",
+        "Live Forensics",
+        "Remote Evidence"
       ],
       "about": [
         "Digital Forensics",
-        "Digital Evidence"
-      ]
+        "Network Isolation",
+        "Live Forensics",
+        "Remote Evidence"
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": false
     },
     {
       "id": "redhotcyber-ram-volatile-evidence",
@@ -76,9 +104,10 @@
       "topic": "forensics",
       "tags": [
         "Digital Forensics",
-        "Memory Forensics",
         "Volatile Evidence",
-        "Order of Volatility"
+        "Memory Forensics",
+        "Order of Volatility",
+        "Evidence Preservation"
       ],
       "about": [
         "Digital Forensics",
@@ -86,7 +115,10 @@
         "Memory Forensics",
         "Order of Volatility",
         "Evidence Preservation"
-      ]
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": false
     },
     {
       "id": "redhotcyber-bitlocker",
@@ -99,7 +131,8 @@
         "Digital Forensics",
         "BitLocker",
         "Disk Encryption",
-        "Live Acquisition"
+        "Live Acquisition",
+        "Digital Evidence Preservation"
       ],
       "about": [
         "Digital Forensics",
@@ -107,7 +140,10 @@
         "Disk Encryption",
         "Live Acquisition",
         "Digital Evidence Preservation"
-      ]
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": false
     },
     {
       "id": "redhotcyber-a-cosa-serve",
@@ -119,8 +155,9 @@
       "tags": [
         "Digital Forensics",
         "Digital Evidence",
-        "Evidence Interpretation",
-        "Incident Response"
+        "Digital Investigation",
+        "Incident Response",
+        "Evidence Interpretation"
       ],
       "about": [
         "Digital Forensics",
@@ -128,7 +165,10 @@
         "Digital Investigation",
         "Incident Response",
         "Evidence Interpretation"
-      ]
+      ],
+      "language": "it",
+      "category": "foundations",
+      "featured": false
     },
     {
       "id": "redhotcyber-storia-digital-forensics",
@@ -138,9 +178,10 @@
       "description": "From early computer investigations to smartphones, cloud services and AI, this article traces how forensic practice evolved around data integrity, reproducibility, tool verification, incomplete acquisitions and the limits of automated analysis.",
       "topic": "forensics",
       "tags": [
-        "Digital Forensics",
-        "Forensic History",
-        "Evidence Integrity",
+        "History of Digital Forensics",
+        "Digital Evidence",
+        "Forensic Acquisition",
+        "Cloud Forensics",
         "AI Forensics"
       ],
       "about": [
@@ -149,7 +190,10 @@
         "Forensic Acquisition",
         "Cloud Forensics",
         "AI Forensics"
-      ]
+      ],
+      "language": "it",
+      "category": "foundations",
+      "featured": false
     },
     {
       "id": "redhotcyber-live-acquisition",
@@ -162,7 +206,9 @@
         "Digital Forensics",
         "Live Acquisition",
         "Volatile Evidence",
-        "Evidence Preservation"
+        "Memory Forensics",
+        "Forensic Acquisition",
+        "Digital Evidence Preservation"
       ],
       "about": [
         "Digital Forensics",
@@ -171,7 +217,10 @@
         "Memory Forensics",
         "Forensic Acquisition",
         "Digital Evidence Preservation"
-      ]
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": false
     },
     {
       "id": "redhotcyber-europol-gap-analysis",
@@ -182,8 +231,10 @@
       "topic": "forensics",
       "tags": [
         "Digital Forensics",
-        "Europol Gap Analysis",
+        "Digital Evidence",
+        "Europol",
         "Forensic Tool Validation",
+        "Interoperability",
         "Evidence Reliability"
       ],
       "about": [
@@ -193,7 +244,10 @@
         "Forensic Tool Validation",
         "Interoperability",
         "Evidence Reliability"
-      ]
+      ],
+      "language": "it",
+      "category": "validation",
+      "featured": false
     },
     {
       "id": "redhotcyber-computer-acceso",
@@ -206,7 +260,8 @@
         "Digital Forensics",
         "Live Forensics",
         "Volatile Evidence",
-        "Evidence Preservation"
+        "Digital Evidence Preservation",
+        "Incident Response"
       ],
       "about": [
         "Digital Forensics",
@@ -214,7 +269,10 @@
         "Volatile Evidence",
         "Digital Evidence Preservation",
         "Incident Response"
-      ]
+      ],
+      "language": "it",
+      "category": "acquisition",
+      "featured": false
     },
     {
       "id": "redhotcyber-ai-classificazione",
@@ -223,10 +281,11 @@
       "date": "2026-10-15",
       "topic": "ai",
       "tags": [
-        "AI in Digital Forensics",
-        "Image Classification",
+        "Digital Forensics",
+        "AI Image Classification",
+        "False Negatives",
         "Model Validation",
-        "False Negatives"
+        "Processing Coverage"
       ],
       "about": [
         "Digital Forensics",
@@ -235,7 +294,10 @@
         "Model Validation",
         "Processing Coverage"
       ],
-      "description": "Automated image classification can speed up forensic review without guaranteeing that relevant material has been identified. The article explores false negatives, recall and precision, decision thresholds, model robustness, processing coverage and the limits of human-in-the-loop verification."
+      "description": "Automated image classification can speed up forensic review without guaranteeing that relevant material has been identified. The article explores false negatives, recall and precision, decision thresholds, model robustness, processing coverage and the limits of human-in-the-loop verification.",
+      "language": "it",
+      "category": "validation",
+      "featured": true
     },
     {
       "id": "redhotcyber-software-forense",
@@ -247,7 +309,8 @@
         "Digital Forensics",
         "Forensic Tool Testing",
         "False Negatives",
-        "Independent Verification"
+        "Independent Verification",
+        "Black-Box Forensic Tools"
       ],
       "about": [
         "Digital Forensics",
@@ -256,7 +319,10 @@
         "Independent Verification",
         "Black-Box Forensic Tools"
       ],
-      "description": "A forensic tool’s failure to flag evidence does not establish its absence. This article examines false negatives, black-box limitations, function-specific testing, independent verification, and the risks of treating repeatable outputs as definitive findings."
+      "description": "A forensic tool’s failure to flag evidence does not establish its absence. This article examines false negatives, black-box limitations, function-specific testing, independent verification, and the risks of treating repeatable outputs as definitive findings.",
+      "language": "it",
+      "category": "validation",
+      "featured": true
     },
     {
       "id": "redhotcyber-acquisire-subito",
@@ -267,8 +333,8 @@
       "tags": [
         "Digital Forensics",
         "Digital Evidence",
-        "First Response",
-        "Forensic Acquisition"
+        "Forensic Acquisition",
+        "First Response"
       ],
       "about": [
         "Digital Forensics",
@@ -276,7 +342,10 @@
         "Forensic Acquisition",
         "First Response"
       ],
-      "description": "The article examines first-response decision-making on live systems: what may exist only in volatile or active state, what intervention can change, and why acquisition choices should follow the state of the evidence rather than a fixed tool-first procedure."
+      "description": "The article examines first-response decision-making on live systems: what may exist only in volatile or active state, what intervention can change, and why acquisition choices should follow the state of the evidence rather than a fixed tool-first procedure.",
+      "language": "it",
+      "category": "acquisition",
+      "featured": false
     }
   ]
 }
