@@ -6,7 +6,7 @@
     },
     {
       "url": "/about/",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-12-10"
     },
     {
       "url": "/research/",
@@ -22,7 +22,7 @@
     },
     {
       "url": "/projects/evidence-first/",
-      "lastmod": "2026-11-19"
+      "lastmod": "2026-12-10"
     },
     {
       "url": "/media/",
@@ -63,6 +63,18 @@
     {
       "url": "/contact/",
       "lastmod": "2026-11-19"
+    },
+    {
+      "url": "/research/msc-thesis/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "url": "/publications/digital-forensics/",
+      "lastmod": "2026-12-10"
+    },
+    {
+      "url": "/it/digital-forensics/",
+      "lastmod": "2026-12-10"
     }
   ]
 }
