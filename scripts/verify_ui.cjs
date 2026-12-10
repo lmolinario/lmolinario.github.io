@@ -10,7 +10,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_CORE_PATH || '/tmp/portfolio-q
 const BASE = process.env.QA_BASE || 'http://127.0.0.1:8765';
 const CHROME = process.env.CHROME_PATH || '/usr/bin/google-chrome';
 const OUTPUT = process.env.QA_OUTPUT || 'audit-artifacts';
-const editorial = ['/', '/about/', '/research/', '/publications/', '/projects/', '/tools/', '/contact/', '/media/'];
+const editorial = ['/', '/about/', '/research/', '/publications/', '/projects/', '/tools/', '/contact/', '/media/', '/research/msc-thesis/', '/publications/digital-forensics/', '/it/digital-forensics/', '/privacy/', '/cookies/', '/legal/'];
 const applications = ['/opengovsec/', '/tools/domain-risk-scan/', '/tools/osint-threat-radar/'];
 const screenshots = [];
 const failures = [];
@@ -50,7 +50,7 @@ const browserOptions = {headless:true, executablePath:CHROME, args:['--no-sandbo
         }
         if (route === '/publications/') {
           const all = await page.locator('article[data-article-topic]').count();
-          await page.locator('button[data-topic-filter="ai"]').click();
+          await page.locator('button[data-topic-filter="validation"]').click();
           const visible = await page.locator('article[data-article-topic]:visible').count();
           if (all < 10 || visible < 1 || visible >= all)
             errors.push('Publication category filters broken');
@@ -74,7 +74,7 @@ const browserOptions = {headless:true, executablePath:CHROME, args:['--no-sandbo
           if (await page.locator('dialog.eq-search-dialog').isVisible()) errors.push('Escape did not close search');
         }
         const file = path.join(OUTPUT, `${route === '/' ? 'home' : route.replace(/\W+/g,'-').replace(/^-|-$/g,'')}-${viewport.name}.png`);
-        if ((route === '/' || route === '/publications/' || route === '/research/') && !errors.length) {
+        if ((route === '/' || route === '/publications/' || route === '/research/' || route === '/research/msc-thesis/' || route === '/it/digital-forensics/') && !errors.length) {
           await page.screenshot({path:file, fullPage:true});
           screenshots.push(file);
         }

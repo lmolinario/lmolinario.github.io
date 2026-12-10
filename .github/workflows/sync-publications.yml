@@ -8,6 +8,7 @@ on:
     paths:
       - 'data/publications.json'
       - 'scripts/sync_publications.py'
+      - 'scripts/render-portfolio.mjs'
       - '.github/workflows/sync-publications.yml'
 
 permissions:
@@ -27,14 +28,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Verify official author records and regenerate site
         run: |
           python scripts/sync_publications.py --discover --write --check
+          node scripts/render-portfolio.mjs --check
+          node scripts/check-portfolio.mjs
           python scripts/site_audit.py
           python scripts/sync_site_shell.py --check
       - name: Commit catalogue and generated pages if changed
         run: |
-          git add data/publications.json publications/index.html index.html sitemap.xml
+          git add -- data/publications.json publications/index.html index.html sitemap.xml media/index.html research/index.html publications/digital-forensics/index.html it/digital-forensics/index.html feed.xml
           if git diff --cached --quiet; then
             echo 'No newly verified articles or publication changes.'
             exit 0

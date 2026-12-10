@@ -12,6 +12,12 @@ on:
       - 'assets/app-editorial.css'
       - 'publications/index.html'
       - 'index.html'
+      - 'research/**'
+      - 'publications/**'
+      - 'it/**'
+      - 'privacy/index.html'
+      - 'cookies/index.html'
+      - 'legal/index.html'
       - 'assets/site.js'
       - 'assets/social-card.svg'
 

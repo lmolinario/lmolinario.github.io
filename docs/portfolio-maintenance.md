@@ -8,3 +8,5 @@ The site remains static and deployable using its existing GitHub Pages configura
 - The existing `python scripts/sync_publications.py --discover --write --check` entry point now delegates rendering to Node. Discovery retains the publisher's Italian description with its language marked; an editor should replace it with an original English technical abstract when available.
 - Keep research claims aligned with the public thesis artifact and respect anonymous review boundaries. Original articles remain on the publisher's website.
 - Browser, external-link, Lighthouse, WCAG and Search Console checks remain separate from structural CI.
+
+The scheduled publication workflow stages every generated editorial page, RSS and sitemap and validates them before committing. Browser QA covers the new research and bilingual editorial pages plus the policy pages on mobile and desktop. Lighthouse reports are local lab results, not field Core Web Vitals.
