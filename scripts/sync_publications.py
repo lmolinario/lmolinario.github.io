@@ -15,6 +15,7 @@ import json
 from pathlib import Path
 import re
 import sys
+import subprocess
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
@@ -124,53 +125,9 @@ def update_structured_data(page: str, rows: list[dict]) -> str:
     return page[:found.start(2)] + encoded + page[found.end(2):]
 
 
-def render(data: dict, rows: list[dict]) -> set[Path]:
-    pub = PUBLICATIONS.read_text(encoding="utf-8")
-    match = PAGE_RE.search(pub)
-    if not match:
-        raise ValueError("Publications article marker missing")
-    pub = pub[:match.start()] + "".join(publication_card(a) for a in rows) + pub[match.end():]
-    pub = update_structured_data(pub, rows)
-    home = HOME.read_text(encoding="utf-8")
-    # Balance recency and thematic coverage, so both filters remain useful.
-    featured = list(rows[:3])
-    featured.extend(row for row in rows if row["topic"] == "ai" and row not in featured)
-    for row in rows:
-        if len(featured) >= 5:
-            break
-        if row not in featured:
-            featured.append(row)
-    featured = sorted(featured[:5], key=lambda row: row["date"], reverse=True)
-    if not HOME_RE.search(home):
-        raise ValueError("Homepage article list missing")
-    home = HOME_RE.sub(
-        lambda m: m.group(1) + "".join(home_card(a, i) for i, a in enumerate(featured, 1)) + m.group(2),
-        home, count=1,
-    )
-    home = re.sub(r'All \d+ technical articles', f'All {len(rows)} technical articles', home)
-    home = re.sub(r'\d+ technical articles</strong>', f'{len(rows)} technical articles</strong>', home)
-    home = re.sub(r'Showing \d+ selected articles', f'Showing {len(featured)} selected articles', home)
-    changes = {}
-    for file, content in ((HOME, home), (PUBLICATIONS, pub)):
-        if file.read_text(encoding="utf-8") != content:
-            changes[file] = content
-    if changes:
-        xml = SITEMAP.read_text(encoding="utf-8")
-        today = dt.date.today().isoformat()
-        for url_path in ("/", "/publications/"):
-            addr = "https://lmolinario.github.io" + url_path
-            pattern = re.compile(
-                r'(<loc>' + re.escape(addr) + r'</loc>\s*<lastmod>)[^<]+(</lastmod>)'
-            )
-            xml, found = pattern.subn(lambda m: m.group(1) + today + m.group(2), xml)
-            if found != 1:
-                raise ValueError("Missing canonical sitemap URL: " + addr)
-        if SITEMAP.read_text(encoding="utf-8") != xml:
-            changes[SITEMAP] = xml
-    for file, content in changes.items():
-        file.write_text(content, encoding="utf-8")
-        print("Updated:", file.relative_to(ROOT))
-    return set(changes)
+def render(data: dict, rows: list[dict]) -> None:
+    """Use the single static renderer; keep the discovery CLI compatible."""
+    subprocess.run(["node", "scripts/render-portfolio.mjs"], cwd=ROOT, check=True)
 
 
 class Document(HTMLParser):
@@ -300,6 +257,10 @@ def discover(data: dict, rows: list[dict]) -> bool:
                 "date": day.isoformat(),
                 "description": re.sub(r'\s+', ' ', description)[:460],
                 "topic": topic,
+                "language": "it",
+                "description_language": "it",
+                "category": ("authenticity" if re.search(r"autenticit|provenienza|manipolaz|hash", title, re.I) else "validation" if topic == "ai" or re.search(r"validaz|software|Europol", title, re.I) else "foundations" if re.search(r"storia|a cosa serve", title, re.I) else "acquisition"),
+                "featured": False,
                 "tags": ["Digital Forensics", "AI Security" if topic == "ai" else "Digital Evidence"],
                 "about": ["Digital Forensics", "AI Security" if topic == "ai" else "Digital Evidence"],
             })
